@@ -368,6 +368,34 @@
             },
             {
               "node_type": "item",
+              "title": "ActWorld-JEPA: Action-Conditioned JEPA World Models Meet Latent Planning for End-to-End Autonomous Driving. [Paper",
+              "description": "] [Code] [Project]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Action-conditioned JEPA world models and latent planning. Main deployments for NAVSIM v1/v2 and nuScenes.",
+                "homepage": "https://adept-thu.github.io/ActWorld-JEPA/",
+                "id": 1408298538,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-23T07:32:14Z",
+                "open_issues": 0,
+                "owner": "adept-thu",
+                "repo": "ActWorld-JEPA",
+                "stars": 91,
+                "topics": [
+                  "autonomous-driving",
+                  "jepa",
+                  "navsim",
+                  "nuscenes",
+                  "trajectory-planning",
+                  "world-model"
+                ]
+              },
+              "first_seen": "2026-11-20T22:38:37.372Z"
+            },
+            {
+              "node_type": "item",
               "title": "GaussianDWM: 3D Gaussian Driving World Model for Unified Scene Understanding and Multi-Modal Generation. [Paper",
               "description": "dtc111111/GaussianDWM",
               "children": [],
@@ -449,34 +477,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-22T20:02:26.726Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ActWorld-JEPA: Action-Conditioned JEPA World Models Meet Latent Planning for End-to-End Autonomous Driving. [Paper",
-              "description": "] [Code] [Project]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Action-conditioned JEPA world models and latent planning. Main deployments for NAVSIM v1/v2 and nuScenes.",
-                "homepage": "https://adept-thu.github.io/ActWorld-JEPA/",
-                "id": 1408298538,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-23T07:32:14Z",
-                "open_issues": 0,
-                "owner": "adept-thu",
-                "repo": "ActWorld-JEPA",
-                "stars": 83,
-                "topics": [
-                  "autonomous-driving",
-                  "jepa",
-                  "navsim",
-                  "nuscenes",
-                  "trajectory-planning",
-                  "world-model"
-                ]
-              },
-              "first_seen": "2026-11-20T22:38:37.372Z"
             },
             {
               "node_type": "item",
@@ -767,7 +767,7 @@
               "repo_info": {
                 "archived": false,
                 "description": "Code for \"Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving\" (WAM-AD Workshop, WACV 2027). Test-time action interventions measure how strongly driving forecasters depend on the ego action, on Cityscapes, BDD100K and a synthetic environment.",
-                "homepage": null,
+                "homepage": "https://doi.org/10.48550/arXiv.2611.24840",
                 "id": 1463037330,
                 "language": "Python",
                 "license": "MIT",
@@ -1036,7 +1036,7 @@
                 "open_issues": 2,
                 "owner": "lzzzzzm",
                 "repo": "II-World",
-                "stars": 190,
+                "stars": 191,
                 "topics": [
                   "autonomous-driving",
                   "occupancy",
@@ -1082,7 +1082,7 @@
                 "open_issues": 1,
                 "owner": "Sta8is",
                 "repo": "DINO-Foresight",
-                "stars": 182,
+                "stars": 183,
                 "topics": [
                   "autonomous-driving",
                   "future-prediction",
@@ -1551,10 +1551,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2024-04-12T08:22:17Z",
-                "open_issues": 27,
+                "open_issues": 29,
                 "owner": "wzzheng",
                 "repo": "OccWorld",
-                "stars": 600,
+                "stars": 601,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -1691,7 +1691,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-07-02T05:29:05Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "OpenDriveLab",
                 "repo": "ViDAR",
                 "stars": 355,
@@ -2132,7 +2132,7 @@
                 "open_issues": 35,
                 "owner": "wayveai",
                 "repo": "mile",
-                "stars": 438,
+                "stars": 437,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -2193,7 +2193,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2932,
+                "stars": 2940,
                 "topics": [
                   "agent",
                   "infra",
@@ -2225,7 +2225,7 @@
                 "open_issues": 55,
                 "owner": "PKU-YuanGroup",
                 "repo": "Helios",
-                "stars": 2288,
+                "stars": 2289,
                 "topics": [
                   "acceleration",
                   "diffusion",
@@ -2407,7 +2407,7 @@
                 "open_issues": 2,
                 "owner": "inclusionAI",
                 "repo": "CodeWorldModel",
-                "stars": 271,
+                "stars": 289,
                 "topics": []
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
@@ -2457,7 +2457,7 @@
                 "open_issues": 4,
                 "owner": "NM512",
                 "repo": "r2dreamer",
-                "stars": 204,
+                "stars": 205,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -2657,8 +2657,8 @@
                 "id": 1454784621,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-26T13:22:47Z",
-                "open_issues": 0,
+                "last_commit": "2026-11-28T13:19:03Z",
+                "open_issues": 1,
                 "owner": "Mind2Act",
                 "repo": "Mind2Act_World",
                 "stars": 55,
@@ -3776,7 +3776,7 @@
                 "open_issues": 14,
                 "owner": "NVIDIA",
                 "repo": "cosmos",
-                "stars": 12483,
+                "stars": 12484,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -3805,6 +3805,36 @@
                   "minecraft",
                   "reinforcement-learning",
                   "world-models"
+                ]
+              },
+              "first_seen": "2026-08-29T00:32:35.403Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Matrix-Game 2.0: An Open-Source, Real-Time, and Streaming Interactive World Model. [Paper",
+              "description": "SkyworkAI/Matrix-Game",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Matrix-Game 4.0: Streaming Neural Rendering for Playable Games",
+                "homepage": "https://matrix-game-v4-0.github.io/page/",
+                "id": 978649191,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-10-29T02:26:29Z",
+                "open_issues": 47,
+                "owner": "SkyworkAI",
+                "repo": "Matrix-Game",
+                "stars": 3002,
+                "topics": [
+                  "genie",
+                  "interactive-video",
+                  "long-horizon-memory",
+                  "long-sequence",
+                  "long-video",
+                  "real-time",
+                  "video-generation",
+                  "world-model"
                 ]
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -3842,36 +3872,6 @@
             },
             {
               "node_type": "item",
-              "title": "Matrix-Game 2.0: An Open-Source, Real-Time, and Streaming Interactive World Model. [Paper",
-              "description": "SkyworkAI/Matrix-Game",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Matrix-Game 4.0: Streaming Neural Rendering for Playable Games",
-                "homepage": "https://matrix-game-v4-0.github.io/page/",
-                "id": 978649191,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-10-29T02:26:29Z",
-                "open_issues": 47,
-                "owner": "SkyworkAI",
-                "repo": "Matrix-Game",
-                "stars": 2997,
-                "topics": [
-                  "genie",
-                  "interactive-video",
-                  "long-horizon-memory",
-                  "long-sequence",
-                  "long-video",
-                  "real-time",
-                  "video-generation",
-                  "world-model"
-                ]
-              },
-              "first_seen": "2026-08-29T00:32:35.403Z"
-            },
-            {
-              "node_type": "item",
               "title": "LongLive: Real-time Interactive Long Video Generation. [Paper",
               "description": "] [Code] [OpenReview]",
               "children": [],
@@ -3886,7 +3886,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2932,
+                "stars": 2940,
                 "topics": [
                   "agent",
                   "infra",
@@ -3918,7 +3918,7 @@
                 "open_issues": 30,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HunyuanWorld-Voyager",
-                "stars": 1613,
+                "stars": 1612,
                 "topics": [
                   "3d",
                   "3d-generation",
@@ -3970,7 +3970,7 @@
                 "open_issues": 8,
                 "owner": "alibaba-damo-academy",
                 "repo": "RynnVLA-002",
-                "stars": 1143,
+                "stars": 1144,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -3991,7 +3991,7 @@
                 "open_issues": 24,
                 "owner": "nvidia-cosmos",
                 "repo": "cosmos-transfer1",
-                "stars": 828,
+                "stars": 829,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4081,7 +4081,7 @@
                 "open_issues": 3,
                 "owner": "galilai-group",
                 "repo": "llm-jepa",
-                "stars": 362,
+                "stars": 364,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4288,7 +4288,7 @@
                 "open_issues": 2,
                 "owner": "gboduljak",
                 "repo": "vfmf",
-                "stars": 60,
+                "stars": 61,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4711,7 +4711,7 @@
                 "open_issues": 59,
                 "owner": "LargeWorldModel",
                 "repo": "LWM",
-                "stars": 7418,
+                "stars": 7419,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4732,7 +4732,7 @@
                 "open_issues": 63,
                 "owner": "facebookresearch",
                 "repo": "jepa",
-                "stars": 4214,
+                "stars": 4213,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4877,7 +4877,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-07-02T05:29:05Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "OpenDriveLab",
                 "repo": "ViDAR",
                 "stars": 355,
@@ -5533,7 +5533,7 @@
                 "open_issues": 1,
                 "owner": "jlin816",
                 "repo": "dynalang",
-                "stars": 421,
+                "stars": 422,
                 "topics": [
                   "agent",
                   "artificial-intelligence",
@@ -5844,7 +5844,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:00:21.251Z",
+    "last_updated": "2026-11-28T22:28:37.791Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect some World Models for Autonomous Driving (and Robotic, etc.) papers. ",
