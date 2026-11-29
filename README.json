@@ -254,8 +254,8 @@
                 "id": 1267154461,
                 "language": "TeX",
                 "license": null,
-                "last_commit": "2026-10-25T08:37:37Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-29T18:20:09Z",
+                "open_issues": 1,
                 "owner": "vid-gen",
                 "repo": "awesome-video-world-model",
                 "stars": 37,
@@ -382,7 +382,7 @@
                 "open_issues": 0,
                 "owner": "adept-thu",
                 "repo": "ActWorld-JEPA",
-                "stars": 91,
+                "stars": 99,
                 "topics": [
                   "autonomous-driving",
                   "jepa",
@@ -658,11 +658,11 @@
                 "id": 1305575641,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-21T08:55:25Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-29T15:05:54Z",
+                "open_issues": 2,
                 "owner": "AIGeeksGroup",
                 "repo": "PanDWM",
-                "stars": 15,
+                "stars": 16,
                 "topics": []
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
@@ -1748,7 +1748,7 @@
                 "open_issues": 6,
                 "owner": "YvanYin",
                 "repo": "DrivingWorld",
-                "stars": 246,
+                "stars": 247,
                 "topics": [
                   "autonomous-driving",
                   "driving-world-model",
@@ -2166,7 +2166,7 @@
                 "open_issues": 42,
                 "owner": "Robbyant",
                 "repo": "lingbot-world",
-                "stars": 4596,
+                "stars": 4598,
                 "topics": [
                   "aigc",
                   "image-to-video",
@@ -2193,7 +2193,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2940,
+                "stars": 2942,
                 "topics": [
                   "agent",
                   "infra",
@@ -2225,7 +2225,7 @@
                 "open_issues": 55,
                 "owner": "PKU-YuanGroup",
                 "repo": "Helios",
-                "stars": 2289,
+                "stars": 2291,
                 "topics": [
                   "acceleration",
                   "diffusion",
@@ -2335,7 +2335,28 @@
                 "open_issues": 5,
                 "owner": "DAGroup-PKU",
                 "repo": "HumanNet",
-                "stars": 374,
+                "stars": 375,
+                "topics": []
+              },
+              "first_seen": "2026-11-20T22:38:37.372Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Code World Model 2.0: Towards Infinite Controllable Video Generation. [Paper",
+              "description": "] [Code] [Project]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1453599674,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-20T03:44:39Z",
+                "open_issues": 2,
+                "owner": "inclusionAI",
+                "repo": "CodeWorldModel",
+                "stars": 320,
                 "topics": []
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
@@ -2390,27 +2411,6 @@
                 ]
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Code World Model 2.0: Towards Infinite Controllable Video Generation. [Paper",
-              "description": "] [Code] [Project]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1453599674,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-20T03:44:39Z",
-                "open_issues": 2,
-                "owner": "inclusionAI",
-                "repo": "CodeWorldModel",
-                "stars": 289,
-                "topics": []
-              },
-              "first_seen": "2026-11-20T22:38:37.372Z"
             },
             {
               "node_type": "item",
@@ -2580,6 +2580,27 @@
             },
             {
               "node_type": "item",
+              "title": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation. [Paper",
+              "description": "AMAP-ML/DreamX-Phi",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
+                "homepage": null,
+                "id": 1333164825,
+                "language": null,
+                "license": "MIT",
+                "last_commit": "2026-09-07T13:02:14Z",
+                "open_issues": 2,
+                "owner": "AMAP-ML",
+                "repo": "DreamX-Phi",
+                "stars": 68,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:32:35.403Z"
+            },
+            {
+              "node_type": "item",
               "title": "PrismWAM: Decoupling State Representations in World Action Models. [Paper",
               "description": "] [Code] [Project]",
               "children": [],
@@ -2602,27 +2623,6 @@
                 ]
               },
               "first_seen": "2026-10-22T20:02:26.726Z"
-            },
-            {
-              "node_type": "item",
-              "title": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation. [Paper",
-              "description": "AMAP-ML/DreamX-Phi",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
-                "homepage": null,
-                "id": 1333164825,
-                "language": null,
-                "license": "MIT",
-                "last_commit": "2026-09-07T13:02:14Z",
-                "open_issues": 2,
-                "owner": "AMAP-ML",
-                "repo": "DreamX-Phi",
-                "stars": 67,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T00:32:35.403Z"
             },
             {
               "node_type": "item",
@@ -2657,8 +2657,8 @@
                 "id": 1454784621,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T13:19:03Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-29T08:18:22Z",
+                "open_issues": 0,
                 "owner": "Mind2Act",
                 "repo": "Mind2Act_World",
                 "stars": 55,
@@ -2904,6 +2904,27 @@
             },
             {
               "node_type": "item",
+              "title": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models. [Paper",
+              "description": "DeepCybo-PhysAI/Fast-JEPA",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": "https://deepcybo-physai.github.io/Fast-JEPA/",
+                "id": 1463816409,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-23T05:12:40Z",
+                "open_issues": 1,
+                "owner": "DeepCybo-PhysAI",
+                "repo": "Fast-JEPA",
+                "stars": 25,
+                "topics": []
+              },
+              "first_seen": "2026-11-21T21:37:23.122Z"
+            },
+            {
+              "node_type": "item",
               "title": "From Generation to Simulation: How Far Are World Models from Being True Simulators? [Paper",
               "description": "AtongWang/world-model-simulators",
               "children": [],
@@ -2931,27 +2952,6 @@
                 ]
               },
               "first_seen": "2026-08-30T19:17:56.585Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models. [Paper",
-              "description": "DeepCybo-PhysAI/Fast-JEPA",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": "https://deepcybo-physai.github.io/Fast-JEPA/",
-                "id": 1463816409,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-23T05:12:40Z",
-                "open_issues": 1,
-                "owner": "DeepCybo-PhysAI",
-                "repo": "Fast-JEPA",
-                "stars": 24,
-                "topics": []
-              },
-              "first_seen": "2026-11-21T21:37:23.122Z"
             },
             {
               "node_type": "item",
@@ -2990,7 +2990,7 @@
                 "open_issues": 1,
                 "owner": "KevinHuge",
                 "repo": "WorldDraft",
-                "stars": 20,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
@@ -3129,7 +3129,7 @@
                 "open_issues": 0,
                 "owner": "AIGeeksGroup",
                 "repo": "JEPA4R",
-                "stars": 12,
+                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
@@ -3489,6 +3489,27 @@
             },
             {
               "node_type": "item",
+              "title": "Doppel: Render the Robot, Generate the World: One Video World Model Across Embodiments. [Paper",
+              "description": "] [Code] [Project]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1448785925,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-07T01:53:38Z",
+                "open_issues": 1,
+                "owner": "DoppelWM",
+                "repo": "Doppel",
+                "stars": 4,
+                "topics": []
+              },
+              "first_seen": "2026-11-20T22:38:37.372Z"
+            },
+            {
+              "node_type": "item",
               "title": "StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model. [Paper",
               "description": "chuangwang123/strideworld",
               "children": [],
@@ -3535,27 +3556,6 @@
                 "topics": []
               },
               "first_seen": "2026-09-04T18:58:36.100Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Doppel: Render the Robot, Generate the World: One Video World Model Across Embodiments. [Paper",
-              "description": "] [Code] [Project]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1448785925,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-11-07T01:53:38Z",
-                "open_issues": 1,
-                "owner": "DoppelWM",
-                "repo": "Doppel",
-                "stars": 3,
-                "topics": []
-              },
-              "first_seen": "2026-11-20T22:38:37.372Z"
             },
             {
               "node_type": "item",
@@ -3776,7 +3776,7 @@
                 "open_issues": 14,
                 "owner": "NVIDIA",
                 "repo": "cosmos",
-                "stars": 12484,
+                "stars": 12491,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -3797,7 +3797,7 @@
                 "open_issues": 90,
                 "owner": "danijar",
                 "repo": "dreamerv3",
-                "stars": 4029,
+                "stars": 4032,
                 "topics": [
                   "artificial-intelligence",
                   "general",
@@ -3825,7 +3825,7 @@
                 "open_issues": 47,
                 "owner": "SkyworkAI",
                 "repo": "Matrix-Game",
-                "stars": 3002,
+                "stars": 3005,
                 "topics": [
                   "genie",
                   "interactive-video",
@@ -3855,7 +3855,7 @@
                 "open_issues": 36,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HunyuanWorld-1.0",
-                "stars": 2998,
+                "stars": 3000,
                 "topics": [
                   "3d",
                   "3d-generation",
@@ -3886,7 +3886,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2940,
+                "stars": 2942,
                 "topics": [
                   "agent",
                   "infra",
@@ -3918,7 +3918,7 @@
                 "open_issues": 30,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HunyuanWorld-Voyager",
-                "stars": 1612,
+                "stars": 1613,
                 "topics": [
                   "3d",
                   "3d-generation",
@@ -3991,7 +3991,7 @@
                 "open_issues": 24,
                 "owner": "nvidia-cosmos",
                 "repo": "cosmos-transfer1",
-                "stars": 829,
+                "stars": 828,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4081,7 +4081,7 @@
                 "open_issues": 3,
                 "owner": "galilai-group",
                 "repo": "llm-jepa",
-                "stars": 364,
+                "stars": 365,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4732,7 +4732,7 @@
                 "open_issues": 63,
                 "owner": "facebookresearch",
                 "repo": "jepa",
-                "stars": 4213,
+                "stars": 4214,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4813,7 +4813,7 @@
                 "open_issues": 16,
                 "owner": "nicklashansen",
                 "repo": "tdmpc2",
-                "stars": 1010,
+                "stars": 1011,
                 "topics": [
                   "reinforcement-learning",
                   "robotics",
@@ -5844,7 +5844,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:28:37.791Z",
+    "last_updated": "2026-11-29T22:39:15.616Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect some World Models for Autonomous Driving (and Robotic, etc.) papers. ",
