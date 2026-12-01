@@ -21,7 +21,7 @@
                 "open_issues": 9,
                 "owner": "HCPLab-SYSU",
                 "repo": "Embodied_AI_Paper_List",
-                "stars": 2196,
+                "stars": 2195,
                 "topics": [
                   "agent",
                   "causality",
@@ -129,7 +129,7 @@
                 "open_issues": 2,
                 "owner": "minnie-lin",
                 "repo": "Awesome-Physics-Cognition-based-Video-Generation",
-                "stars": 334,
+                "stars": 333,
                 "topics": [
                   "3d",
                   "4d",
@@ -193,7 +193,7 @@
                 "open_issues": 5,
                 "owner": "BestJunYu",
                 "repo": "Awesome-Physics-aware-Generation",
-                "stars": 304,
+                "stars": 303,
                 "topics": [
                   "generative-physical-ai-in-vision"
                 ]
@@ -212,7 +212,7 @@
                 "id": 1193264999,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-23T17:59:09Z",
+                "last_commit": "2026-11-30T19:03:00Z",
                 "open_issues": 5,
                 "owner": "x-zheng16",
                 "repo": "Awesome-Embodied-AI-Safety",
@@ -382,7 +382,7 @@
                 "open_issues": 0,
                 "owner": "adept-thu",
                 "repo": "ActWorld-JEPA",
-                "stars": 99,
+                "stars": 117,
                 "topics": [
                   "autonomous-driving",
                   "jepa",
@@ -393,6 +393,48 @@
                 ]
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
+            },
+            {
+              "node_type": "item",
+              "title": "[WorldDrive] Bridging Scene Generation and Planning: Driving with World Model via Unifying Vision and Motion Representation. [Paper",
+              "description": "TabGuigui/WorldDrive",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[NeurIPS 2026] Implementation of Bridging Scene Generation and Planning: Driving with World Model via Unifying Vision and Motion Representation",
+                "homepage": null,
+                "id": 1181536271,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-18T13:56:13Z",
+                "open_issues": 0,
+                "owner": "TabGuigui",
+                "repo": "WorldDrive",
+                "stars": 87,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:32:35.403Z"
+            },
+            {
+              "node_type": "item",
+              "title": "WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving. [Paper",
+              "description": "] [Code] [Project]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "[ICLR 2026] WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving",
+                "homepage": "https://wm-research.github.io/worldsplat/",
+                "id": 1196277923,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-03-31T03:54:22Z",
+                "open_issues": 4,
+                "owner": "xiaomi-research",
+                "repo": "worldsplat",
+                "stars": 86,
+                "topics": []
+              },
+              "first_seen": "2026-11-10T00:13:04.064Z"
             },
             {
               "node_type": "item",
@@ -414,48 +456,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
-            },
-            {
-              "node_type": "item",
-              "title": "[WorldDrive] Bridging Scene Generation and Planning: Driving with World Model via Unifying Vision and Motion Representation. [Paper",
-              "description": "TabGuigui/WorldDrive",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[NeurIPS 2026] Implementation of Bridging Scene Generation and Planning: Driving with World Model via Unifying Vision and Motion Representation",
-                "homepage": null,
-                "id": 1181536271,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-18T13:56:13Z",
-                "open_issues": 0,
-                "owner": "TabGuigui",
-                "repo": "WorldDrive",
-                "stars": 85,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T00:32:35.403Z"
-            },
-            {
-              "node_type": "item",
-              "title": "WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving. [Paper",
-              "description": "] [Code] [Project]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "[ICLR 2026] WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving",
-                "homepage": "https://wm-research.github.io/worldsplat/",
-                "id": 1196277923,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-03-31T03:54:22Z",
-                "open_issues": 4,
-                "owner": "xiaomi-research",
-                "repo": "worldsplat",
-                "stars": 84,
-                "topics": []
-              },
-              "first_seen": "2026-11-10T00:13:04.064Z"
             },
             {
               "node_type": "item",
@@ -543,27 +543,6 @@
             },
             {
               "node_type": "item",
-              "title": "Vega: Learning to Drive with Natural Language Instructions. [Paper",
-              "description": "zuosc19/Vega",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Vega: Learning to Drive with Natural Language Instructions",
-                "homepage": "https://zuosc19.github.io/Vega",
-                "id": 1192846762,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-03-27T06:59:49Z",
-                "open_issues": 4,
-                "owner": "zuosc19",
-                "repo": "Vega",
-                "stars": 43,
-                "topics": []
-              },
-              "first_seen": "2026-08-29T00:32:35.403Z"
-            },
-            {
-              "node_type": "item",
               "title": "WorldRFT: Latent World Model Planning with Reinforcement Fine-Tuning for Autonomous Driving. [Paper",
               "description": "pengxuanyang/WorldRFT",
               "children": [],
@@ -582,6 +561,27 @@
                 "topics": []
               },
               "first_seen": "2026-10-22T20:02:26.726Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Vega: Learning to Drive with Natural Language Instructions. [Paper",
+              "description": "zuosc19/Vega",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Vega: Learning to Drive with Natural Language Instructions",
+                "homepage": "https://zuosc19.github.io/Vega",
+                "id": 1192846762,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-03-27T06:59:49Z",
+                "open_issues": 4,
+                "owner": "zuosc19",
+                "repo": "Vega",
+                "stars": 42,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:32:35.403Z"
             },
             {
               "node_type": "item",
@@ -641,7 +641,7 @@
                 "open_issues": 2,
                 "owner": "tsinghua-fib-lab",
                 "repo": "UrbanWorld2.0",
-                "stars": 35,
+                "stars": 36,
                 "topics": []
               },
               "first_seen": "2026-11-10T00:13:04.064Z"
@@ -725,7 +725,7 @@
                 "open_issues": 1,
                 "owner": "zttt04",
                 "repo": "Drive2Gauss_",
-                "stars": 7,
+                "stars": 8,
                 "topics": []
               },
               "first_seen": "2026-10-24T18:45:45.795Z"
@@ -877,7 +877,7 @@
                 "open_issues": 8,
                 "owner": "Kevin-thu",
                 "repo": "Epona",
-                "stars": 394,
+                "stars": 396,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-models",
@@ -1107,7 +1107,7 @@
                 "open_issues": 2,
                 "owner": "valeoai",
                 "repo": "VideoActionModel",
-                "stars": 174,
+                "stars": 175,
                 "topics": [
                   "autonomous-driving",
                   "mobile-robots",
@@ -1196,7 +1196,7 @@
                 "open_issues": 1,
                 "owner": "HaoranZhuExplorer",
                 "repo": "adljepa",
-                "stars": 68,
+                "stars": 69,
                 "topics": [
                   "autonomous-driving",
                   "lidar-point-cloud",
@@ -1643,7 +1643,7 @@
                 "open_issues": 22,
                 "owner": "BraveGroup",
                 "repo": "LAW",
-                "stars": 399,
+                "stars": 400,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -1660,7 +1660,7 @@
                 "id": 799392105,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2025-12-12T00:51:43Z",
+                "last_commit": "2026-11-30T18:52:40Z",
                 "open_issues": 4,
                 "owner": "ucd-dare",
                 "repo": "CarDreamer",
@@ -2193,7 +2193,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2942,
+                "stars": 2951,
                 "topics": [
                   "agent",
                   "infra",
@@ -2225,7 +2225,7 @@
                 "open_issues": 55,
                 "owner": "PKU-YuanGroup",
                 "repo": "Helios",
-                "stars": 2291,
+                "stars": 2289,
                 "topics": [
                   "acceleration",
                   "diffusion",
@@ -2267,7 +2267,7 @@
                 "open_issues": 78,
                 "owner": "Robbyant",
                 "repo": "lingbot-va",
-                "stars": 1995,
+                "stars": 1996,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -2309,7 +2309,7 @@
                 "open_issues": 5,
                 "owner": "H-EmbodVis",
                 "repo": "VEGA-3D",
-                "stars": 429,
+                "stars": 428,
                 "topics": [
                   "multimodal-large-language-models",
                   "spatial-reasoning",
@@ -2352,11 +2352,11 @@
                 "id": 1453599674,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-20T03:44:39Z",
+                "last_commit": "2026-11-30T07:11:54Z",
                 "open_issues": 2,
                 "owner": "inclusionAI",
                 "repo": "CodeWorldModel",
-                "stars": 320,
+                "stars": 369,
                 "topics": []
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
@@ -2403,7 +2403,7 @@
                 "open_issues": 1,
                 "owner": "H-EmbodVis",
                 "repo": "HyDRA",
-                "stars": 291,
+                "stars": 290,
                 "topics": [
                   "video-generation",
                   "world-models",
@@ -2428,7 +2428,7 @@
                 "open_issues": 14,
                 "owner": "OpenWAM",
                 "repo": "OpenWAM",
-                "stars": 257,
+                "stars": 260,
                 "topics": [
                   "dynamics-learning",
                   "pretrained-models",
@@ -2500,10 +2500,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-19T10:08:00Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "Anyverse-Dynamics",
                 "repo": "Phoenix-MWA",
-                "stars": 108,
+                "stars": 109,
                 "topics": []
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
@@ -2566,7 +2566,7 @@
                 "open_issues": 1,
                 "owner": "CSU-JPG",
                 "repo": "MIND",
-                "stars": 81,
+                "stars": 80,
                 "topics": [
                   "3d",
                   "aigc",
@@ -2577,6 +2577,31 @@
                 ]
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
+            },
+            {
+              "node_type": "item",
+              "title": "PrismWAM: Decoupling State Representations in World Action Models. [Paper",
+              "description": "] [Code] [Project]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Official implementation of PrismWAM: Decoupling State Representations in World Action Models",
+                "homepage": "https://prism-wam.github.io/",
+                "id": 1426049371,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-10-23T07:09:32Z",
+                "open_issues": 2,
+                "owner": "THUSI-Lab",
+                "repo": "PrismWAM",
+                "stars": 68,
+                "topics": [
+                  "depth",
+                  "wam",
+                  "world-action-model"
+                ]
+              },
+              "first_seen": "2026-10-22T20:02:26.726Z"
             },
             {
               "node_type": "item",
@@ -2598,31 +2623,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
-            },
-            {
-              "node_type": "item",
-              "title": "PrismWAM: Decoupling State Representations in World Action Models. [Paper",
-              "description": "] [Code] [Project]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Official implementation of PrismWAM: Decoupling State Representations in World Action Models",
-                "homepage": "https://prism-wam.github.io/",
-                "id": 1426049371,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-10-23T07:09:32Z",
-                "open_issues": 2,
-                "owner": "THUSI-Lab",
-                "repo": "PrismWAM",
-                "stars": 67,
-                "topics": [
-                  "depth",
-                  "wam",
-                  "world-action-model"
-                ]
-              },
-              "first_seen": "2026-10-22T20:02:26.726Z"
             },
             {
               "node_type": "item",
@@ -2657,11 +2657,11 @@
                 "id": 1454784621,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T08:18:22Z",
+                "last_commit": "2026-12-01T06:38:41Z",
                 "open_issues": 0,
                 "owner": "Mind2Act",
                 "repo": "Mind2Act_World",
-                "stars": 55,
+                "stars": 56,
                 "topics": [
                   "benchmark",
                   "embodied-ai",
@@ -2734,7 +2734,7 @@
                 "open_issues": 1,
                 "owner": "gaoxiang12",
                 "repo": "ga-wm",
-                "stars": 40,
+                "stars": 41,
                 "topics": [
                   "vla",
                   "world-action-model"
@@ -2754,7 +2754,7 @@
                 "id": 965147585,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-25T23:52:32Z",
+                "last_commit": "2026-11-30T01:21:10Z",
                 "open_issues": 5,
                 "owner": "legel",
                 "repo": "deepearth",
@@ -2820,6 +2820,27 @@
             },
             {
               "node_type": "item",
+              "title": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models. [Paper",
+              "description": "DeepCybo-PhysAI/Fast-JEPA",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": "https://deepcybo-physai.github.io/Fast-JEPA/",
+                "id": 1463816409,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-23T05:12:40Z",
+                "open_issues": 1,
+                "owner": "DeepCybo-PhysAI",
+                "repo": "Fast-JEPA",
+                "stars": 32,
+                "topics": []
+              },
+              "first_seen": "2026-11-21T21:37:23.122Z"
+            },
+            {
+              "node_type": "item",
               "title": "R2M-Bench: Evaluating Revisit Memory via Relative Consistency in Interactive Video World Models. [Paper",
               "description": "AMAP-ML/R2MBench",
               "children": [],
@@ -2872,7 +2893,7 @@
                 "id": 924105199,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-15T12:10:47Z",
+                "last_commit": "2026-11-30T12:43:31Z",
                 "open_issues": 12,
                 "owner": "BasisResearch",
                 "repo": "predicators",
@@ -2893,7 +2914,7 @@
                 "id": 924105199,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-15T12:10:47Z",
+                "last_commit": "2026-11-30T12:43:31Z",
                 "open_issues": 12,
                 "owner": "BasisResearch",
                 "repo": "predicators",
@@ -2901,27 +2922,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-10T20:02:18.985Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models. [Paper",
-              "description": "DeepCybo-PhysAI/Fast-JEPA",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": "https://deepcybo-physai.github.io/Fast-JEPA/",
-                "id": 1463816409,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-23T05:12:40Z",
-                "open_issues": 1,
-                "owner": "DeepCybo-PhysAI",
-                "repo": "Fast-JEPA",
-                "stars": 25,
-                "topics": []
-              },
-              "first_seen": "2026-11-21T21:37:23.122Z"
             },
             {
               "node_type": "item",
@@ -2965,11 +2965,11 @@
                 "id": 1415990055,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T05:35:44Z",
+                "last_commit": "2026-11-30T05:20:44Z",
                 "open_issues": 1,
                 "owner": "junha1125",
                 "repo": "LaLa-World",
-                "stars": 23,
+                "stars": 24,
                 "topics": []
               },
               "first_seen": "2026-10-25T18:59:58.525Z"
@@ -2997,31 +2997,6 @@
             },
             {
               "node_type": "item",
-              "title": "RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models. [Paper",
-              "description": "] [Code] [Project]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models",
-                "homepage": "https://roboworm.github.io/roboworm/",
-                "id": 1437932670,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-10-29T09:08:39Z",
-                "open_issues": 0,
-                "owner": "cair-vinuni",
-                "repo": "roboworm",
-                "stars": 19,
-                "topics": [
-                  "robotics",
-                  "vla",
-                  "world-models"
-                ]
-              },
-              "first_seen": "2026-11-01T20:27:24.980Z"
-            },
-            {
-              "node_type": "item",
               "title": "Imagine-then-Plan: Agent Learning from Adaptive Lookahead with World Models. [Paper",
               "description": "] [Proceedings] [Code]",
               "children": [],
@@ -3043,6 +3018,31 @@
                 ]
               },
               "first_seen": "2026-11-20T22:38:37.372Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models. [Paper",
+              "description": "] [Code] [Project]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "RoboWorM: Evaluating Movement Realism, Consistency and Acceleration Affects in Embodied Video World Models",
+                "homepage": "https://roboworm.github.io/roboworm/",
+                "id": 1437932670,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-10-29T09:08:39Z",
+                "open_issues": 0,
+                "owner": "cair-vinuni",
+                "repo": "roboworm",
+                "stars": 18,
+                "topics": [
+                  "robotics",
+                  "vla",
+                  "world-models"
+                ]
+              },
+              "first_seen": "2026-11-01T20:27:24.980Z"
             },
             {
               "node_type": "item",
@@ -3292,6 +3292,27 @@
             },
             {
               "node_type": "item",
+              "title": "[AIM] Training Controllable World Models via Action Influence Maximization. [Paper",
+              "description": "] [Code] [Project]",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Sample Efficient Data-Driven Exploration",
+                "homepage": "https://princeton-prism.github.io/action-influence-maximization/",
+                "id": 1416017728,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-10-23T18:21:32Z",
+                "open_issues": 1,
+                "owner": "princeton-prism",
+                "repo": "action-influence-maximization",
+                "stars": 8,
+                "topics": []
+              },
+              "first_seen": "2026-10-24T18:45:45.795Z"
+            },
+            {
+              "node_type": "item",
               "title": "PLaW-VLA: Predictive Latent World Modeling for Vision-Language-Action Policies. [Paper",
               "description": "RainyRobo/PLaW-VLA",
               "children": [],
@@ -3339,27 +3360,6 @@
                 "topics": []
               },
               "first_seen": "2026-10-27T20:39:51.463Z"
-            },
-            {
-              "node_type": "item",
-              "title": "[AIM] Training Controllable World Models via Action Influence Maximization. [Paper",
-              "description": "] [Code] [Project]",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Sample Efficient Data-Driven Exploration",
-                "homepage": "https://princeton-prism.github.io/action-influence-maximization/",
-                "id": 1416017728,
-                "language": null,
-                "license": null,
-                "last_commit": "2026-10-23T18:21:32Z",
-                "open_issues": 1,
-                "owner": "princeton-prism",
-                "repo": "action-influence-maximization",
-                "stars": 7,
-                "topics": []
-              },
-              "first_seen": "2026-10-24T18:45:45.795Z"
             },
             {
               "node_type": "item",
@@ -3618,7 +3618,7 @@
                 "id": 1453828180,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-14T06:23:12Z",
+                "last_commit": "2026-11-30T01:29:55Z",
                 "open_issues": 0,
                 "owner": "Dovisya",
                 "repo": "WA-JEPA",
@@ -3776,7 +3776,7 @@
                 "open_issues": 14,
                 "owner": "NVIDIA",
                 "repo": "cosmos",
-                "stars": 12491,
+                "stars": 12503,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -3797,7 +3797,7 @@
                 "open_issues": 90,
                 "owner": "danijar",
                 "repo": "dreamerv3",
-                "stars": 4032,
+                "stars": 4036,
                 "topics": [
                   "artificial-intelligence",
                   "general",
@@ -3825,7 +3825,7 @@
                 "open_issues": 47,
                 "owner": "SkyworkAI",
                 "repo": "Matrix-Game",
-                "stars": 3005,
+                "stars": 3015,
                 "topics": [
                   "genie",
                   "interactive-video",
@@ -3855,7 +3855,7 @@
                 "open_issues": 36,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HunyuanWorld-1.0",
-                "stars": 3000,
+                "stars": 3002,
                 "topics": [
                   "3d",
                   "3d-generation",
@@ -3886,7 +3886,7 @@
                 "open_issues": 1,
                 "owner": "NVlabs",
                 "repo": "LongLive",
-                "stars": 2942,
+                "stars": 2951,
                 "topics": [
                   "agent",
                   "infra",
@@ -4012,7 +4012,7 @@
                 "open_issues": 18,
                 "owner": "stdstu12",
                 "repo": "YUME",
-                "stars": 691,
+                "stars": 690,
                 "topics": [
                   "image-to-video",
                   "interactive-generation",
@@ -4463,7 +4463,7 @@
                 "id": 924105199,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-15T12:10:47Z",
+                "last_commit": "2026-11-30T12:43:31Z",
                 "open_issues": 12,
                 "owner": "BasisResearch",
                 "repo": "predicators",
@@ -4732,7 +4732,7 @@
                 "open_issues": 63,
                 "owner": "facebookresearch",
                 "repo": "jepa",
-                "stars": 4214,
+                "stars": 4215,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -4783,7 +4783,7 @@
                 "open_issues": 10,
                 "owner": "PKU-YuanGroup",
                 "repo": "MagicTime",
-                "stars": 1337,
+                "stars": 1336,
                 "topics": [
                   "diffusion-models",
                   "long-video-generation",
@@ -4813,33 +4813,12 @@
                 "open_issues": 16,
                 "owner": "nicklashansen",
                 "repo": "tdmpc2",
-                "stars": 1011,
+                "stars": 1012,
                 "topics": [
                   "reinforcement-learning",
                   "robotics",
                   "world-model"
                 ]
-              },
-              "first_seen": "2026-08-29T00:32:35.403Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Pandora: Towards General World Model with Natural Language Actions and Video States. [Paper",
-              "description": "maitrix-org/Pandora",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Pandora: Towards General World Model with Natural Language Actions and Video States",
-                "homepage": "https://world-model.ai",
-                "id": 804492748,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2024-09-23T06:07:54Z",
-                "open_issues": 4,
-                "owner": "maitrix-org",
-                "repo": "Pandora",
-                "stars": 538,
-                "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
             },
@@ -4859,6 +4838,27 @@
                 "open_issues": 96,
                 "owner": "microsoft",
                 "repo": "causica",
+                "stars": 537,
+                "topics": []
+              },
+              "first_seen": "2026-08-29T00:32:35.403Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Pandora: Towards General World Model with Natural Language Actions and Video States. [Paper",
+              "description": "maitrix-org/Pandora",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Pandora: Towards General World Model with Natural Language Actions and Video States",
+                "homepage": "https://world-model.ai",
+                "id": 804492748,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2024-09-23T06:07:54Z",
+                "open_issues": 4,
+                "owner": "maitrix-org",
+                "repo": "Pandora",
                 "stars": 537,
                 "topics": []
               },
@@ -4906,7 +4906,7 @@
                 "open_issues": 18,
                 "owner": "GuanxingLu",
                 "repo": "ManiGaussian",
-                "stars": 285,
+                "stars": 284,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:32:35.403Z"
@@ -5844,7 +5844,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:39:15.616Z",
+    "last_updated": "2026-12-01T06:45:19.877Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collect some World Models for Autonomous Driving (and Robotic, etc.) papers. ",
@@ -5856,7 +5856,7 @@
       "open_issues": 0,
       "owner": "LMD0311",
       "repo": "Awesome-World-Model",
-      "stars": 2306,
+      "stars": 2307,
       "topics": [
         "artificial-intelligence",
         "artificial-intelligence-algorithms",
